@@ -1,0 +1,4180 @@
+{
+  "id": "rooftop_helipad_night",
+  "name": "Rooftop Helipad Night",
+  "description": "Night rooftop with painted helipad circle, edge barrier with city skyline, aviation flood light pool, access door, and quiet mechanical corner, city glow and hard night light",
+  "lighting": "city glow and hard aviation floodlight, deep night shadows",
+  "primary_soft_zone": "Z_Pad",
+  "photo_zones": [
+    {
+      "zone_id": "Z_Pad",
+      "name": "Helipad circle",
+      "description": "painted helipad H and circle on the roof",
+      "lighting": "city glow ambient with soft night fill",
+      "prompt_pieces": [
+        {
+          "id": "P01",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing on the painted helipad circle at night, one hand in her hair, city glow behind, soft smile, full body visible from head to toe, feet clearly visible on the marked concrete, chin slightly down, eyes through the lashes, left hand in the hair, right hand at the thigh",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "P02",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing centered on the helipad H, arms relaxed, night sky and city lights, full body visible from head to toe, feet clearly visible, shoulders soft, long neck, weight on the right leg, left knee soft",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "P03",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing in profile on the pad, quiet expression, neon and sodium light mix, full body visible from head to toe, feet clearly visible, weight on the far leg, near hip cocked, right hand resting lightly, left arm relaxed",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "profile",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "P04",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing looking back over the shoulder on the helipad, full body visible from head to toe, weight on the far leg, near hip cocked, right hand resting lightly, left arm relaxed",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "over_shoulder",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "P05",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing far on the pad so the whole marked circle and roof edge read, subject medium in the night frame, full body visible from head to toe, shoulders soft, long neck, weight on the right leg, left knee soft",
+          "framing": "full_body_negative_space",
+          "framing_tech": "long distance shot, full body visible from head to toe, feet clearly visible touching the ground, subject small in frame, large empty space around the figure, wide environment background, entire body inside the frame",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "P06",
+          "type": "sitting",
+          "stage": "glamour",
+          "prompt": "sitting on the helipad concrete, knees up, arms around shins, soft smile under city glow, chin slightly down toward camera, right forearm on the raised knee",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "sitting",
+          "_refined": true
+        },
+        {
+          "id": "P07",
+          "type": "sitting",
+          "stage": "glamour",
+          "prompt": "sitting with legs extended on the pad, leaning back on her hands, face to the night sky, spine long, weight on one hip, left hand on the left thigh, right hand behind for balance",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "sitting",
+          "_refined": true
+        },
+        {
+          "id": "P08",
+          "type": "kneeling",
+          "stage": "intimate",
+          "prompt": "kneeling upright on the pad, hands on thighs, city lights in her eyes, quiet gaze toward camera, right knee slightly advanced",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3"
+          ],
+          "min_level": 2,
+          "max_level": 3,
+          "_pose_class": "kneeling",
+          "_refined": true
+        },
+        {
+          "id": "P09",
+          "type": "lying",
+          "stage": "intimate",
+          "prompt": "lying on her back on the helipad, one arm above her head, looking up at night sky, full body visible from head to toe, quiet unforced expression, right knee drawn forward, left leg extended",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "high_angle",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "lying",
+          "_refined": true
+        },
+        {
+          "id": "P10",
+          "type": "lying",
+          "stage": "intimate",
+          "prompt": "lying on her side on the painted marks, head on her arm, soft intimate gaze, quiet unforced expression, right knee bent up, left leg long",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "lying",
+          "_refined": true
+        },
+        {
+          "id": "P11",
+          "type": "all_fours",
+          "stage": "intimate",
+          "prompt": "on all fours on the pad looking back, arched back, city glow behind, left hand on the thigh, right hand soft on the surface",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "over_shoulder",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "all_fours",
+          "_refined": true
+        },
+        {
+          "id": "P12",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing stretching both arms overhead on the helipad, long line under night sky, full body visible from head to toe, feet clearly visible, weight on the right leg, left knee soft",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "P13",
+          "type": "close_beauty",
+          "stage": "beauty",
+          "prompt": "close beauty on the pad, cool city light on face, quiet eyes, weight on the far leg, near hip cocked, weight on the right leg, left knee soft",
+          "framing": "close_up",
+          "framing_tech": "close-up framing, face and shoulders, shallow depth of field",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "close_beauty",
+          "_refined": true
+        },
+        {
+          "id": "P14",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing hands clasped behind her back on the H, chest open, calm stare, full body visible from head to toe, feet clearly visible, shoulders soft, long neck, left hand in the hair, right hand at the thigh",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "P15",
+          "type": "kneeling",
+          "stage": "intimate",
+          "prompt": "kneeling then sitting back on her heels on the concrete, hands in her hair, quiet gaze toward camera, right knee slightly advanced",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3"
+          ],
+          "min_level": 2,
+          "max_level": 3,
+          "_pose_class": "kneeling",
+          "_refined": true
+        },
+        {
+          "id": "P16",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing still across the pad, weight settled, full body visible from head to toe, feet clearly visible, chin slightly down, eyes through the lashes, weight on the right leg, left knee soft",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "P17",
+          "type": "all_fours",
+          "stage": "intimate",
+          "prompt": "on all fours, head lowered, hair pooling on the painted concrete, rear three-quarter, left hand on the thigh, right hand soft on the surface",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "all_fours",
+          "_refined": true
+        },
+        {
+          "id": "P18",
+          "type": "sitting",
+          "stage": "glamour",
+          "prompt": "sitting cross-legged on the pad, back straight, hands on knees, night air, spine long, weight on one hip, left hand on the left thigh, right hand behind for balance",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "sitting",
+          "_refined": true
+        },
+        {
+          "id": "Z_Pad-X1",
+          "type": "present",
+          "stage": "intimate",
+          "prompt": "kneeling present near the helipad circle, hips elevated toward the lens, knees wide, looking back, hips high, knees wide, her exposed rear and open pussy fully presented, chin over the shoulder, eyes on the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X2",
+          "type": "present",
+          "stage": "intimate",
+          "prompt": "kneeling low near the helipad circle with her weight on one forearm, hips lifted and turned toward the lens, knees wide, looking back over the far shoulder, hips high, knees wide, her exposed rear and open pussy fully presented",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X3",
+          "type": "present",
+          "stage": "intimate",
+          "prompt": "presenting from a low crouch near the helipad circle, hips pushed back toward the lens, knees wide, looking back over the shoulder, the present held in the lower half of the frame",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X4",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "kneeling near the helipad circle with her back to the lens, hips high, her anus fully visible and open in frame, looking back, spine long",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X5",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "kneeling near the helipad circle facing away, chest down and hips raised, her anus fully visible and open in frame, cheek half turned to the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X6",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "kneeling near the helipad circle with the hips squared to the lens, her anus fully visible and open in frame, head turned back along the shoulder, lower back arched",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X7",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "on all fours near the helipad circle, looking back, one hand spreading her ass cheek open in explicitly spreading herself open, arched back, weight forward on the free hand",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X8",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "on all fours near the helipad circle, one shoulder dipped low and the hips squared to the lens, one hand reaching back to spread a cheek, gaze back over the shoulder",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X9",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "on all fours near the helipad circle, hips high and one hand spreading her ass cheek open in explicitly spreading herself open, shoulders low, face turned to the lens",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X10",
+          "type": "low_pov",
+          "stage": "intimate",
+          "prompt": "low point-of-view between knees spread wide near the helipad circle, body above the lens, her exposed open vulva dominant in the frame, eyes down the body toward the camera",
+          "framing": "low_pov",
+          "framing_tech": "camera very low between the thighs, genitals center frame",
+          "camera_angle": "low",
+          "angle_tech": "low angle looking up, legs and hips dominant",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "low_pov",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X11",
+          "type": "low_pov",
+          "stage": "intimate",
+          "prompt": "low point-of-view from between the thighs near the helipad circle, hips and knees spread wide filling the top of the frame, body above the lens, her exposed open vulva dominant in the frame",
+          "framing": "low_pov",
+          "framing_tech": "camera very low between the thighs, genitals center frame",
+          "camera_angle": "low",
+          "angle_tech": "low angle looking up, legs and hips dominant",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "low_pov",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X12",
+          "type": "low_pov",
+          "stage": "intimate",
+          "prompt": "low point-of-view from the floor near the helipad circle, knees spread wide and open pussy above the lens, hands holding the thighs apart, eyes down the body",
+          "framing": "medium",
+          "framing_tech": "medium shot from the hips up, open lap and hands centered, face in the upper third",
+          "camera_angle": "low",
+          "angle_tech": "low angle looking up, legs and hips dominant",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "low_pov",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X13",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "butterfly seat near the helipad circle, soles together, knees open wide, hands braced behind, chest open, gaze straight into the lens",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X14",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "butterfly seat near the helipad circle, soles together, knees dropped open, weight back on both hands, long throat and open chest, eyes on the lens",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X15",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "butterfly seat near the helipad circle, soles together and knees wide, her exposed open pussy centered in the frame, hands braced behind, face soft above",
+          "framing": "medium",
+          "framing_tech": "medium shot from the hips up, open lap and hands centered, face in the upper third",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X16",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "butterfly seat near the helipad circle, soles together and knees dropped wide open, the open exposed vulva held in the whole figure, hands braced behind, chest open, gaze straight into the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X17",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "on her back near the helipad circle, knees in M shape, hips slightly lifted, arms above the head, looking up into the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "high",
+          "angle_tech": "high angle looking down",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X18",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "on her back near the helipad circle, knees in M shape and fallen open, hips lifted toward the lens, one hand above the head and the other on the inner thigh",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "high",
+          "angle_tech": "high angle looking down",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X19",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "on her back near the helipad circle, knees in M shape and open toward the lens, hips lifted, one arm above the head, face tipped back",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "high",
+          "angle_tech": "high angle looking down",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X20",
+          "type": "fingering",
+          "stage": "intimate",
+          "prompt": "seated near the helipad circle, one hand between thighs spread open with fingers clearly spreading and inside her pussy, soft arch through the lower back, chin down, eyes through the lashes",
+          "framing": "medium",
+          "framing_tech": "medium shot waist up, empty space around the shoulders",
+          "camera_angle": "eye_level",
+          "angle_tech": "camera at eye level, natural perspective",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "fingering",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X21",
+          "type": "fingering",
+          "stage": "intimate",
+          "prompt": "reclining back near the helipad circle, legs open and one hand between them with fingers clearly spreading and inside her pussy, other hand on the surface for balance, mouth slightly open",
+          "framing": "medium",
+          "framing_tech": "medium shot waist up, empty space around the shoulders",
+          "camera_angle": "eye_level",
+          "angle_tech": "camera at eye level, natural perspective",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "fingering",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Pad-X22",
+          "type": "fingering",
+          "stage": "intimate",
+          "prompt": "seated near the helipad circle with her knees parted toward the lens, one hand between the thighs with fingers clearly spreading and inside her pussy, the whole figure in frame, arch through the lower back, eyes through the lashes",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "fingering",
+          "_heat_pass": true
+        },
+        {
+          "id": "STORY1",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing on the painted helipad circle with her hands loose at her sides, looking toward the distant city lights",
+          "framing": "full_body",
+          "framing_tech": "full body shot, the subject and surrounding location visible",
+          "camera_angle": "three_quarter",
+          "compatible_clothing_levels": [
+            "level_0"
+          ],
+          "min_level": 0,
+          "max_level": 0,
+          "_pose_class": "standing"
+        },
+        {
+          "id": "STORY2",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing beside the painted helipad letter with her weight on one leg and one hand shading her eyes from the rooftop light",
+          "framing": "medium_full",
+          "framing_tech": "three-quarter shot from mid-thigh up, with the subject and setting visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0"
+          ],
+          "min_level": 0,
+          "max_level": 0,
+          "_pose_class": "standing"
+        },
+        {
+          "id": "STORY3",
+          "type": "sitting",
+          "stage": "glamour",
+          "prompt": "sitting on the dry rooftop pad near the painted circle, her legs folded to one side and city lights behind her",
+          "framing": "medium_full",
+          "framing_tech": "three-quarter shot from mid-thigh up, with the subject and setting visible",
+          "camera_angle": "profile",
+          "compatible_clothing_levels": [
+            "level_0"
+          ],
+          "min_level": 0,
+          "max_level": 0,
+          "_pose_class": "sitting"
+        },
+        {
+          "id": "STORY4",
+          "type": "kneeling",
+          "stage": "glamour",
+          "prompt": "kneeling beside the painted helipad marking with both hands resting on her thighs, looking toward the rooftop access door",
+          "framing": "full_body",
+          "framing_tech": "full body shot, the subject and surrounding location visible",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_0"
+          ],
+          "min_level": 0,
+          "max_level": 0,
+          "_pose_class": "kneeling"
+        },
+        {
+          "id": "scene_2_0",
+          "type": "sitting",
+          "stage": "glamour",
+          "prompt": "sitting on the dry rooftop beside the painted helipad letter, looking toward the floodlight",
+          "framing": "medium_full",
+          "framing_tech": "three-quarter shot from mid-thigh up, subject and setting visible",
+          "camera_angle": "three_quarter",
+          "compatible_clothing_levels": [
+            "level_2"
+          ],
+          "min_level": 2,
+          "max_level": 2,
+          "_pose_class": "sitting"
+        },
+        {
+          "id": "scene_2_1",
+          "type": "kneeling",
+          "stage": "glamour",
+          "prompt": "kneeling on the rooftop pad within the painted circle, looking toward the access door",
+          "framing": "full_body",
+          "framing_tech": "full body shot, subject and setting visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2"
+          ],
+          "min_level": 2,
+          "max_level": 2,
+          "_pose_class": "kneeling"
+        },
+        {
+          "id": "Z_Pad-HX1",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "lying on her back, one leg stretched straight up, the other knee open, hands on the raised ankle, her exposed vulva fully open and facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Pad-HX2",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "lying on her back, knees wide, both hands spreading her outer lips wide open so her pussy is fully exposed to the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Pad-HX3",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "on all fours, both hands gripping her cheeks and pulling them wide so her anus is fully open and centred, looking back over her shoulder",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "over_shoulder_rear",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Pad-HX4",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "lying on her back in a deep W pose, feet flat and wide, knees open hard, her exposed vulva facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Pad-HX5",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "lying on her back in deep butterfly, soles together, knees forced wide, both hands spreading her outer lips, open vulva facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Pad-HX6",
+          "type": "present",
+          "stage": "intimate",
+          "prompt": "on all fours, deep arch, hips high, knees wide, looking back, her exposed rear and open pussy clearly visible to the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "over_shoulder_rear",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "present",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Pad-HX7",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "squatting with knees wide, both hands spreading her pussy open above the low camera, looking down into the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_low",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Pad-HX8",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "on all fours, hips vertical, both hands spreading her cheeks so her anus faces the low camera directly, looking back",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_low",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Pad-HX9",
+          "type": "fingering",
+          "stage": "intimate",
+          "prompt": "lying on her back, knees open, both hands at her centre — one spreading her lips wide, two fingers of the other clearly inside — wet open vulva facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "fingering",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Pad-HX10",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "lying on her back, both legs raised in a wide V, ankles held, hips slightly lifted, her exposed vulva centred and open",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_hard_explicit": true
+        }
+      ]
+    },
+    {
+      "zone_id": "Z_Edge",
+      "name": "Roof edge",
+      "description": "edge barrier with deep city skyline view",
+      "lighting": "city night bokeh, cool ambient",
+      "prompt_pieces": [
+        {
+          "id": "E01",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing at the rooftop edge barrier, one hand on the rail, city skyline deep below, soft smile, full body visible from head to toe, feet clearly visible on the roof deck, shoulders soft, long neck, right hand resting lightly, left arm relaxed",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "E02",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing with both hands on the edge rail, leaning slightly toward the view, full body visible from head to toe, feet clearly visible, shoulders soft, long neck, weight on the right leg, left knee soft",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "E03",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing in profile at the edge, hair moving in the night wind, quiet expression, full body visible from head to toe, feet clearly visible, chin slightly down, eyes through the lashes, weight on the right leg, left knee soft",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "profile",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "E04",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing looking back over the shoulder from the edge toward the helipad, full body visible from head to toe, chin slightly down, eyes through the lashes, weight on the right leg, left knee soft",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "over_shoulder",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "E05",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing small against the vast night city from the edge, subject medium in frame, full body visible from head to toe, shoulders soft, long neck, weight on the right leg, left knee soft",
+          "framing": "full_body_negative_space",
+          "framing_tech": "long distance shot, full body visible from head to toe, feet clearly visible touching the ground, subject small in frame, large empty space around the figure, wide environment background, entire body inside the frame",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "E06",
+          "type": "leaning",
+          "stage": "glamour",
+          "prompt": "leaning both forearms on the edge rail, body angled, soft smile toward camera, shoulders soft, long neck, right hand resting lightly, left arm relaxed",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "leaning",
+          "_refined": true
+        },
+        {
+          "id": "E07",
+          "type": "sitting",
+          "stage": "glamour",
+          "prompt": "sitting carefully near the edge with feet on the deck, hands on the rail, soft smile, soft arch through the lower back, right knee higher, left foot soft",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "sitting",
+          "_refined": true
+        },
+        {
+          "id": "E08",
+          "type": "close_beauty",
+          "stage": "beauty",
+          "prompt": "close beauty at the edge, city bokeh behind, quiet eyes, soft S-curve through the waist, weight on the left leg, right hip out",
+          "framing": "close_up",
+          "framing_tech": "close-up framing, face and shoulders, shallow depth of field",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "close_beauty",
+          "_refined": true
+        },
+        {
+          "id": "E09",
+          "type": "kneeling",
+          "stage": "intimate",
+          "prompt": "kneeling at the rail base, hands on the barrier, looking up, long torso, soft open shoulders, left hand on the thigh, right hand soft on the surface",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_low",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3"
+          ],
+          "min_level": 2,
+          "max_level": 3,
+          "_pose_class": "kneeling",
+          "_refined": true
+        },
+        {
+          "id": "E10",
+          "type": "all_fours",
+          "stage": "intimate",
+          "prompt": "on all fours near the edge looking back, arched back, skyline soft behind, right knee slightly advanced",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "over_shoulder",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "all_fours",
+          "_refined": true
+        },
+        {
+          "id": "E11",
+          "type": "lying",
+          "stage": "intimate",
+          "prompt": "lying on her side on the roof deck near the edge, soft intimate gaze, hips relaxed, shoulders open to the light, right knee drawn forward, left leg extended",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "lying",
+          "_refined": true
+        },
+        {
+          "id": "E12",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing three-quarter at the rail, far hand on barrier, near hand on hip, full body visible from head to toe",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing"
+        },
+        {
+          "id": "E13",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing hands clasped behind her back at the edge, chest open to the city, calm stare, full body visible from head to toe, feet clearly visible, shoulders soft, long neck, left hand in the hair, right hand at the thigh",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "E14",
+          "type": "sitting",
+          "stage": "glamour",
+          "prompt": "sitting on the deck with back to the rail, knees up, quiet look toward the pad, chin slightly down toward camera, right forearm on the raised knee",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "sitting",
+          "_refined": true
+        },
+        {
+          "id": "E15",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing still along the edge stance, weight settled, full body visible from head to toe, feet clearly visible, chin slightly down, eyes through the lashes, left hand in the hair, right hand at the thigh",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "E16",
+          "type": "kneeling",
+          "stage": "intimate",
+          "prompt": "kneeling then sitting back on her heels at the edge, hands in her hair, quiet gaze toward camera, left hand on the thigh, right hand soft on the surface",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3"
+          ],
+          "min_level": 2,
+          "max_level": 3,
+          "_pose_class": "kneeling",
+          "_refined": true
+        },
+        {
+          "id": "Z_Edge-X1",
+          "type": "present",
+          "stage": "intimate",
+          "prompt": "kneeling present at the roof edge, hips elevated toward the lens, knees wide, looking back, hips high, knees wide, her exposed rear and open pussy fully presented, chin over the shoulder, eyes on the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Edge-X2",
+          "type": "present",
+          "stage": "intimate",
+          "prompt": "presenting from a low crouch at the roof edge, hips pushed back toward the lens, knees wide, looking back over the shoulder, the present held in the lower half of the frame",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Edge-X3",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "kneeling at the roof edge with her back to the lens, hips high, her anus fully visible and open in frame, looking back, spine long",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Edge-X4",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "kneeling at the roof edge with the hips squared to the lens, her anus fully visible and open in frame, head turned back along the shoulder, lower back arched",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Edge-X5",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "on all fours at the roof edge, looking back, one hand spreading her ass cheek open in explicitly spreading herself open, arched back, weight forward on the free hand",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Edge-X6",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "on all fours at the roof edge, hips high and one hand spreading her ass cheek open in explicitly spreading herself open, shoulders low, face turned to the lens",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Edge-X7",
+          "type": "low_pov",
+          "stage": "intimate",
+          "prompt": "low point-of-view between knees spread wide at the roof edge, body above the lens, her exposed open vulva dominant in the frame, eyes down the body toward the camera",
+          "framing": "low_pov",
+          "framing_tech": "camera very low between the thighs, genitals center frame",
+          "camera_angle": "low",
+          "angle_tech": "low angle looking up, legs and hips dominant",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "low_pov",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Edge-X8",
+          "type": "low_pov",
+          "stage": "intimate",
+          "prompt": "low point-of-view from the floor at the roof edge, knees spread wide and open pussy above the lens, hands holding the thighs apart, eyes down the body",
+          "framing": "medium",
+          "framing_tech": "medium shot from the hips up, open lap and hands centered, face in the upper third",
+          "camera_angle": "low",
+          "angle_tech": "low angle looking up, legs and hips dominant",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "low_pov",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Edge-X9",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "butterfly seat at the roof edge, soles together, knees open wide, hands braced behind, chest open, gaze straight into the lens",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Edge-X10",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "butterfly seat at the roof edge, soles together and knees wide, her exposed open pussy centered in the frame, hands braced behind, face soft above",
+          "framing": "medium",
+          "framing_tech": "medium shot from the hips up, open lap and hands centered, face in the upper third",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Edge-X11",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "butterfly seat at the roof edge, soles together and knees dropped wide open, the open exposed vulva held in the whole figure, hands braced behind, chest open, gaze straight into the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Edge-X12",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "on her back at the roof edge, knees in M shape, hips slightly lifted, arms above the head, looking up into the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "high",
+          "angle_tech": "high angle looking down",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Edge-X13",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "on her back at the roof edge, knees in M shape and open toward the lens, hips lifted, one arm above the head, face tipped back",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "high",
+          "angle_tech": "high angle looking down",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Edge-X14",
+          "type": "fingering",
+          "stage": "intimate",
+          "prompt": "seated at the roof edge, one hand between thighs spread open with fingers clearly spreading and inside her pussy, soft arch through the lower back, chin down, eyes through the lashes",
+          "framing": "medium",
+          "framing_tech": "medium shot waist up, empty space around the shoulders",
+          "camera_angle": "eye_level",
+          "angle_tech": "camera at eye level, natural perspective",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "fingering",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Edge-X15",
+          "type": "fingering",
+          "stage": "intimate",
+          "prompt": "seated at the roof edge with her knees parted toward the lens, one hand between the thighs with fingers clearly spreading and inside her pussy, the whole figure in frame, arch through the lower back, eyes through the lashes",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "fingering",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Edge-HX1",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "lying on her back, one leg stretched straight up, the other knee open, hands on the raised ankle, her exposed vulva fully open and facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Edge-HX2",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "lying on her back, knees wide, both hands spreading her outer lips wide open so her pussy is fully exposed to the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Edge-HX3",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "on all fours, both hands gripping her cheeks and pulling them wide so her anus is fully open and centred, looking back over her shoulder",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "over_shoulder_rear",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Edge-HX4",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "lying on her back in a deep W pose, feet flat and wide, knees open hard, her exposed vulva facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Edge-HX5",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "lying on her back in deep butterfly, soles together, knees forced wide, both hands spreading her outer lips, open vulva facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Edge-HX6",
+          "type": "present",
+          "stage": "intimate",
+          "prompt": "on all fours, deep arch, hips high, knees wide, looking back, her exposed rear and open pussy clearly visible to the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "over_shoulder_rear",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "present",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Edge-HX7",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "squatting with knees wide, both hands spreading her pussy open above the low camera, looking down into the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_low",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Edge-HX8",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "on all fours, hips vertical, both hands spreading her cheeks so her anus faces the low camera directly, looking back",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_low",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Edge-HX9",
+          "type": "fingering",
+          "stage": "intimate",
+          "prompt": "lying on her back, knees open, both hands at her centre — one spreading her lips wide, two fingers of the other clearly inside — wet open vulva facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "fingering",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Edge-HX10",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "lying on her back, both legs raised in a wide V, ankles held, hips slightly lifted, her exposed vulva centred and open",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_hard_explicit": true
+        }
+      ]
+    },
+    {
+      "zone_id": "Z_Lights",
+      "name": "Flood light",
+      "description": "hard rooftop flood or aviation light pool",
+      "lighting": "city glow and hard aviation floodlight, deep night shadows",
+      "prompt_pieces": [
+        {
+          "id": "L01",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing under a rooftop flood or aviation light, one hand shielding her eyes, soft smile, full body visible from head to toe, feet clearly visible on the concrete, weight on the far leg, near hip cocked, weight on the right leg, left knee soft",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "L02",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing half in the hard light pool, half in night shadow, calm gaze, full body visible from head to toe, feet clearly visible, weight on the far leg, near hip cocked, weight on the left leg, right hip out",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "L03",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing in profile in the light beam, quiet expression, full body visible from head to toe, feet clearly visible, chin slightly down, eyes through the lashes, weight on the right leg, left knee soft",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "profile",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "L04",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing looking back over the shoulder from the light pool, full body visible from head to toe, chin slightly down, eyes through the lashes, left hand in the hair, right hand at the thigh",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "over_shoulder",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "L05",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing far so the light pool and dark roof both read, subject medium in frame, full body visible from head to toe, weight on the far leg, near hip cocked, left hand in the hair, right hand at the thigh",
+          "framing": "full_body_negative_space",
+          "framing_tech": "long distance shot, full body visible from head to toe, feet clearly visible touching the ground, subject small in frame, large empty space around the figure, wide environment background, entire body inside the frame",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "L06",
+          "type": "sitting",
+          "stage": "glamour",
+          "prompt": "sitting in the edge of the light pool, knees up, arms around shins, soft smile, chin slightly down toward camera, left hand on the left thigh, right hand behind for balance",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "sitting",
+          "_refined": true
+        },
+        {
+          "id": "L07",
+          "type": "kneeling",
+          "stage": "intimate",
+          "prompt": "kneeling in the hard light, hands on thighs, face bright against night, quiet gaze toward camera, right knee slightly advanced",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3"
+          ],
+          "min_level": 2,
+          "max_level": 3,
+          "_pose_class": "kneeling",
+          "_refined": true
+        },
+        {
+          "id": "L08",
+          "type": "close_beauty",
+          "stage": "beauty",
+          "prompt": "close beauty in the rooftop light, hard key with night falloff, quiet eyes, soft S-curve through the waist, right hand resting lightly, left arm relaxed",
+          "framing": "close_up",
+          "framing_tech": "close-up framing, face and shoulders, shallow depth of field",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "close_beauty",
+          "_refined": true
+        },
+        {
+          "id": "L09",
+          "type": "lying",
+          "stage": "intimate",
+          "prompt": "lying on her side at the light edge, soft intimate gaze from the shadow, hips relaxed, shoulders open to the light, right knee drawn forward, left leg extended",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "lying",
+          "_refined": true
+        },
+        {
+          "id": "L10",
+          "type": "all_fours",
+          "stage": "intimate",
+          "prompt": "on all fours in the light pool looking back, arched back, right knee slightly advanced",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "over_shoulder",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "all_fours",
+          "_refined": true
+        },
+        {
+          "id": "L11",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing three-quarter in the beam, hand in hair, soft smile, full body visible from head to toe, feet clearly visible, weight on the left leg, right hip out",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "L12",
+          "type": "leaning",
+          "stage": "glamour",
+          "prompt": "leaning forward with hands on thighs in the light, hair falling, looking toward camera, weight on the far leg, near hip cocked, right hand resting lightly, left arm relaxed",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "leaning",
+          "_refined": true
+        },
+        {
+          "id": "L13",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing hands clasped behind her back in the light, chest open, calm stare, full body visible from head to toe, feet clearly visible, chin slightly down, eyes through the lashes, weight on the right leg, left knee soft",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "L14",
+          "type": "sitting",
+          "stage": "glamour",
+          "prompt": "sitting with legs extended in the light pool, leaning back on her hands, chin slightly down toward camera, left hand on the left thigh, right hand behind for balance",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "sitting",
+          "_refined": true
+        },
+        {
+          "id": "L15",
+          "type": "lying",
+          "stage": "intimate",
+          "prompt": "lying on her back in the light, knees bent, looking up into the flood, long soft body line, left arm under the head, right hand on the hip",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "high_angle",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "lying",
+          "_refined": true
+        },
+        {
+          "id": "L16",
+          "type": "kneeling",
+          "stage": "intimate",
+          "prompt": "kneeling then sitting back on her heels in the beam, hands lifting hair, quiet gaze toward camera, left hand on the thigh, right hand soft on the surface",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3"
+          ],
+          "min_level": 2,
+          "max_level": 3,
+          "_pose_class": "kneeling",
+          "_refined": true
+        },
+        {
+          "id": "Z_Lights-X1",
+          "type": "present",
+          "stage": "intimate",
+          "prompt": "kneeling present in the light pool, hips elevated toward the lens, knees wide, looking back, hips high, knees wide, her exposed rear and open pussy fully presented, chin over the shoulder, eyes on the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Lights-X2",
+          "type": "present",
+          "stage": "intimate",
+          "prompt": "presenting from a low crouch in the light pool, hips pushed back toward the lens, knees wide, looking back over the shoulder, the present held in the lower half of the frame",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Lights-X3",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "kneeling in the light pool with her back to the lens, hips high, her anus fully visible and open in frame, looking back, spine long",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Lights-X4",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "kneeling in the light pool with the hips squared to the lens, her anus fully visible and open in frame, head turned back along the shoulder, lower back arched",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Lights-X5",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "on all fours in the light pool, looking back, one hand spreading her ass cheek open in explicitly spreading herself open, arched back, weight forward on the free hand",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Lights-X6",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "on all fours in the light pool, hips high and one hand spreading her ass cheek open in explicitly spreading herself open, shoulders low, face turned to the lens",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Lights-X7",
+          "type": "low_pov",
+          "stage": "intimate",
+          "prompt": "low point-of-view between knees spread wide in the light pool, body above the lens, her exposed open vulva dominant in the frame, eyes down the body toward the camera",
+          "framing": "low_pov",
+          "framing_tech": "camera very low between the thighs, genitals center frame",
+          "camera_angle": "low",
+          "angle_tech": "low angle looking up, legs and hips dominant",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "low_pov",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Lights-X8",
+          "type": "low_pov",
+          "stage": "intimate",
+          "prompt": "low point-of-view from the floor in the light pool, knees spread wide and open pussy above the lens, hands holding the thighs apart, eyes down the body",
+          "framing": "medium",
+          "framing_tech": "medium shot from the hips up, open lap and hands centered, face in the upper third",
+          "camera_angle": "low",
+          "angle_tech": "low angle looking up, legs and hips dominant",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "low_pov",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Lights-X9",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "butterfly seat in the light pool, soles together, knees open wide, hands braced behind, chest open, gaze straight into the lens",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Lights-X10",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "butterfly seat in the light pool, soles together and knees wide, her exposed open pussy centered in the frame, hands braced behind, face soft above",
+          "framing": "medium",
+          "framing_tech": "medium shot from the hips up, open lap and hands centered, face in the upper third",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Lights-X11",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "butterfly seat in the light pool, soles together and knees dropped wide open, the open exposed vulva held in the whole figure, hands braced behind, chest open, gaze straight into the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Lights-X12",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "on her back in the light pool, knees in M shape, hips slightly lifted, arms above the head, looking up into the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "high",
+          "angle_tech": "high angle looking down",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Lights-X13",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "on her back in the light pool, knees in M shape and open toward the lens, hips lifted, one arm above the head, face tipped back",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "high",
+          "angle_tech": "high angle looking down",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Lights-X14",
+          "type": "fingering",
+          "stage": "intimate",
+          "prompt": "seated in the light pool, one hand between thighs spread open with fingers clearly spreading and inside her pussy, soft arch through the lower back, chin down, eyes through the lashes",
+          "framing": "medium",
+          "framing_tech": "medium shot waist up, empty space around the shoulders",
+          "camera_angle": "eye_level",
+          "angle_tech": "camera at eye level, natural perspective",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "fingering",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Lights-X15",
+          "type": "fingering",
+          "stage": "intimate",
+          "prompt": "seated in the light pool with her knees parted toward the lens, one hand between the thighs with fingers clearly spreading and inside her pussy, the whole figure in frame, arch through the lower back, eyes through the lashes",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "fingering",
+          "_heat_pass": true
+        },
+        {
+          "id": "scene_3_0",
+          "type": "standing",
+          "stage": "intimate",
+          "prompt": "standing on the rooftop in the pool of floodlight, looking toward the painted helipad",
+          "framing": "medium_full",
+          "framing_tech": "three-quarter shot from mid-thigh up, subject and setting visible",
+          "camera_angle": "three_quarter",
+          "compatible_clothing_levels": [
+            "level_3"
+          ],
+          "min_level": 3,
+          "max_level": 3,
+          "_pose_class": "standing"
+        },
+        {
+          "id": "scene_3_1",
+          "type": "sitting",
+          "stage": "intimate",
+          "prompt": "sitting on the dry rooftop within the floodlight pool, looking toward the distant skyline",
+          "framing": "full_body",
+          "framing_tech": "full body shot, subject and setting visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_3"
+          ],
+          "min_level": 3,
+          "max_level": 3,
+          "_pose_class": "sitting"
+        },
+        {
+          "id": "Z_Lights-HX1",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "lying on her back, one leg stretched straight up, the other knee open, hands on the raised ankle, her exposed vulva fully open and facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Lights-HX2",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "lying on her back, knees wide, both hands spreading her outer lips wide open so her pussy is fully exposed to the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Lights-HX3",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "on all fours, both hands gripping her cheeks and pulling them wide so her anus is fully open and centred, looking back over her shoulder",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "over_shoulder_rear",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Lights-HX4",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "lying on her back in a deep W pose, feet flat and wide, knees open hard, her exposed vulva facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Lights-HX5",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "lying on her back in deep butterfly, soles together, knees forced wide, both hands spreading her outer lips, open vulva facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Lights-HX6",
+          "type": "present",
+          "stage": "intimate",
+          "prompt": "on all fours, deep arch, hips high, knees wide, looking back, her exposed rear and open pussy clearly visible to the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "over_shoulder_rear",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "present",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Lights-HX7",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "squatting with knees wide, both hands spreading her pussy open above the low camera, looking down into the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_low",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Lights-HX8",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "on all fours, hips vertical, both hands spreading her cheeks so her anus faces the low camera directly, looking back",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_low",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Lights-HX9",
+          "type": "fingering",
+          "stage": "intimate",
+          "prompt": "lying on her back, knees open, both hands at her centre — one spreading her lips wide, two fingers of the other clearly inside — wet open vulva facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "fingering",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Lights-HX10",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "lying on her back, both legs raised in a wide V, ankles held, hips slightly lifted, her exposed vulva centred and open",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_hard_explicit": true
+        }
+      ]
+    },
+    {
+      "zone_id": "Z_Door",
+      "name": "Access door",
+      "description": "rooftop access door and threshold",
+      "lighting": "city glow and hard aviation floodlight, deep night shadows",
+      "prompt_pieces": [
+        {
+          "id": "D01",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing at the rooftop access door, one hand on the handle, night air behind, soft smile, full body visible from head to toe, feet clearly visible on the deck, shoulders soft, long neck, right hand resting lightly, left arm relaxed",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "D02",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing in the open doorway to the roof, body framed by the dark stairwell, full body visible from head to toe, feet clearly visible, soft S-curve through the waist, right hand resting lightly, left arm relaxed",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "D03",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing in profile at the door, hand trailing the frame, quiet expression, full body visible from head to toe, feet clearly visible, soft S-curve through the waist, right hand resting lightly, left arm relaxed",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "profile",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "D04",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing looking back over the shoulder from the door into the roof, full body visible from head to toe, weight on the far leg, near hip cocked, right hand resting lightly, left arm relaxed",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "over_shoulder",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "D05",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing framed by the door so stairwell dark and roof night both read, subject medium in frame, full body visible from head to toe, chin slightly down, eyes through the lashes, weight on the left leg, right hip out",
+          "framing": "full_body_negative_space",
+          "framing_tech": "long distance shot, full body visible from head to toe, feet clearly visible touching the ground, subject small in frame, large empty space around the figure, wide environment background, entire body inside the frame",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "D06",
+          "type": "leaning",
+          "stage": "glamour",
+          "prompt": "leaning a shoulder into the door frame, ankle crossed, arms loosely folded, calm gaze, shoulders soft, long neck, left hand in the hair, right hand at the thigh",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "leaning",
+          "_refined": true
+        },
+        {
+          "id": "D07",
+          "type": "leaning",
+          "stage": "glamour",
+          "prompt": "leaning both hands high on the door frame, body stretched, looking toward camera, soft S-curve through the waist, weight on the left leg, right hip out",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_low",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "leaning",
+          "_refined": true
+        },
+        {
+          "id": "D08",
+          "type": "sitting",
+          "stage": "glamour",
+          "prompt": "sitting on the threshold step, hands on the frame base, soft smile, spine long, weight on one hip, left hand on the left thigh, right hand behind for balance",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "sitting",
+          "_refined": true
+        },
+        {
+          "id": "D09",
+          "type": "kneeling",
+          "stage": "intimate",
+          "prompt": "kneeling just outside the door on the roof, hands on thighs, looking up, long torso, soft open shoulders, right knee slightly advanced",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_low",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3"
+          ],
+          "min_level": 2,
+          "max_level": 3,
+          "_pose_class": "kneeling",
+          "_refined": true
+        },
+        {
+          "id": "D10",
+          "type": "close_beauty",
+          "stage": "beauty",
+          "prompt": "close beauty in the doorway mix of stairwell and night light, chin slightly down, eyes through the lashes, left hand in the hair, right hand at the thigh",
+          "framing": "close_up",
+          "framing_tech": "close-up framing, face and shoulders, shallow depth of field",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "close_beauty",
+          "_refined": true
+        },
+        {
+          "id": "D11",
+          "type": "all_fours",
+          "stage": "intimate",
+          "prompt": "on all fours at the threshold looking back onto the roof, arched back, right knee slightly advanced",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "over_shoulder",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "all_fours",
+          "_refined": true
+        },
+        {
+          "id": "D12",
+          "type": "lying",
+          "stage": "intimate",
+          "prompt": "lying on her side on the deck near the door, soft intimate gaze, hips relaxed, shoulders open to the light, left arm under the head, right hand on the hip",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "lying",
+          "_refined": true
+        },
+        {
+          "id": "D13",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing three-quarter in the frame, far hand on metal, near hand on hip, soft smile, full body visible from head to toe",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing"
+        },
+        {
+          "id": "D14",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing mid-doorway, both hands on opposite sides of the frame, open stance, full body visible from head to toe, feet clearly visible, shoulders soft, long neck, weight on the right leg, left knee soft",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "D15",
+          "type": "sitting",
+          "stage": "glamour",
+          "prompt": "sitting on the deck just outside the door, knees up, arms around shins, quiet look toward the pad, spine long, weight on one hip, right forearm on the raised knee",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "sitting",
+          "_refined": true
+        },
+        {
+          "id": "D16",
+          "type": "kneeling",
+          "stage": "intimate",
+          "prompt": "kneeling in the doorway facing the roof, hands on the floor, looking up, long torso, soft open shoulders, right knee slightly advanced",
+          "framing": "medium",
+          "framing_tech": "medium shot waist up, empty space around the shoulders",
+          "camera_angle": "slightly_low",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3"
+          ],
+          "min_level": 2,
+          "max_level": 3,
+          "_pose_class": "kneeling",
+          "_refined": true
+        },
+        {
+          "id": "Z_Door-X1",
+          "type": "present",
+          "stage": "intimate",
+          "prompt": "kneeling present against the access door, hips elevated toward the lens, knees wide, looking back, hips high, knees wide, her exposed rear and open pussy fully presented, chin over the shoulder, eyes on the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Door-X2",
+          "type": "present",
+          "stage": "intimate",
+          "prompt": "presenting from a low crouch against the access door, hips pushed back toward the lens, knees wide, looking back over the shoulder, the present held in the lower half of the frame",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Door-X3",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "kneeling against the access door with her back to the lens, hips high, her anus fully visible and open in frame, looking back, spine long",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Door-X4",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "kneeling against the access door with the hips squared to the lens, her anus fully visible and open in frame, head turned back along the shoulder, lower back arched",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Door-X5",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "on all fours against the access door, looking back, one hand spreading her ass cheek open in explicitly spreading herself open, arched back, weight forward on the free hand",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Door-X6",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "on all fours against the access door, hips high and one hand spreading her ass cheek open in explicitly spreading herself open, shoulders low, face turned to the lens",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Door-X7",
+          "type": "low_pov",
+          "stage": "intimate",
+          "prompt": "low point-of-view between knees spread wide against the access door, body above the lens, her exposed open vulva dominant in the frame, eyes down the body toward the camera",
+          "framing": "low_pov",
+          "framing_tech": "camera very low between the thighs, genitals center frame",
+          "camera_angle": "low",
+          "angle_tech": "low angle looking up, legs and hips dominant",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "low_pov",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Door-X8",
+          "type": "low_pov",
+          "stage": "intimate",
+          "prompt": "low point-of-view from the floor against the access door, knees spread wide and open pussy above the lens, hands holding the thighs apart, eyes down the body",
+          "framing": "medium",
+          "framing_tech": "medium shot from the hips up, open lap and hands centered, face in the upper third",
+          "camera_angle": "low",
+          "angle_tech": "low angle looking up, legs and hips dominant",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "low_pov",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Door-X9",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "butterfly seat against the access door, soles together, knees open wide, hands braced behind, chest open, gaze straight into the lens",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Door-X10",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "butterfly seat against the access door, soles together and knees wide, her exposed open pussy centered in the frame, hands braced behind, face soft above",
+          "framing": "medium",
+          "framing_tech": "medium shot from the hips up, open lap and hands centered, face in the upper third",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Door-X11",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "butterfly seat against the access door, soles together and knees dropped wide open, the open exposed vulva held in the whole figure, hands braced behind, chest open, gaze straight into the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Door-X12",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "on her back against the access door, knees in M shape, hips slightly lifted, arms above the head, looking up into the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "high",
+          "angle_tech": "high angle looking down",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Door-X13",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "on her back against the access door, knees in M shape and open toward the lens, hips lifted, one arm above the head, face tipped back",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "high",
+          "angle_tech": "high angle looking down",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Door-X14",
+          "type": "fingering",
+          "stage": "intimate",
+          "prompt": "seated against the access door, one hand between thighs spread open with fingers clearly spreading and inside her pussy, soft arch through the lower back, chin down, eyes through the lashes",
+          "framing": "medium",
+          "framing_tech": "medium shot waist up, empty space around the shoulders",
+          "camera_angle": "eye_level",
+          "angle_tech": "camera at eye level, natural perspective",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "fingering",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Door-X15",
+          "type": "fingering",
+          "stage": "intimate",
+          "prompt": "seated against the access door with her knees parted toward the lens, one hand between the thighs with fingers clearly spreading and inside her pussy, the whole figure in frame, arch through the lower back, eyes through the lashes",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "fingering",
+          "_heat_pass": true
+        },
+        {
+          "id": "scene_1_0",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing beside the rooftop access door, looking toward the painted helipad circle",
+          "framing": "medium_full",
+          "framing_tech": "three-quarter shot from mid-thigh up, subject and setting visible",
+          "camera_angle": "three_quarter",
+          "compatible_clothing_levels": [
+            "level_1"
+          ],
+          "min_level": 1,
+          "max_level": 1,
+          "_pose_class": "standing"
+        },
+        {
+          "id": "scene_1_1",
+          "type": "sitting",
+          "stage": "glamour",
+          "prompt": "sitting on the roof beside the access door, looking toward the city lights",
+          "framing": "full_body",
+          "framing_tech": "full body shot, subject and setting visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_1"
+          ],
+          "min_level": 1,
+          "max_level": 1,
+          "_pose_class": "sitting"
+        },
+        {
+          "id": "Z_Door-HX1",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "lying on her back, one leg stretched straight up, the other knee open, hands on the raised ankle, her exposed vulva fully open and facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Door-HX2",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "lying on her back, knees wide, both hands spreading her outer lips wide open so her pussy is fully exposed to the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Door-HX3",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "on all fours, both hands gripping her cheeks and pulling them wide so her anus is fully open and centred, looking back over her shoulder",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "over_shoulder_rear",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Door-HX4",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "lying on her back in a deep W pose, feet flat and wide, knees open hard, her exposed vulva facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Door-HX5",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "lying on her back in deep butterfly, soles together, knees forced wide, both hands spreading her outer lips, open vulva facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Door-HX6",
+          "type": "present",
+          "stage": "intimate",
+          "prompt": "on all fours, deep arch, hips high, knees wide, looking back, her exposed rear and open pussy clearly visible to the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "over_shoulder_rear",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "present",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Door-HX7",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "squatting with knees wide, both hands spreading her pussy open above the low camera, looking down into the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_low",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Door-HX8",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "on all fours, hips vertical, both hands spreading her cheeks so her anus faces the low camera directly, looking back",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_low",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Door-HX9",
+          "type": "fingering",
+          "stage": "intimate",
+          "prompt": "lying on her back, knees open, both hands at her centre — one spreading her lips wide, two fingers of the other clearly inside — wet open vulva facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "fingering",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Door-HX10",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "lying on her back, both legs raised in a wide V, ankles held, hips slightly lifted, her exposed vulva centred and open",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_hard_explicit": true
+        }
+      ]
+    },
+    {
+      "zone_id": "Z_Corner",
+      "name": "Quiet corner",
+      "description": "mechanical units and quiet roof corner",
+      "lighting": "softer residual city light",
+      "prompt_pieces": [
+        {
+          "id": "C01",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing in a quiet roof corner away from the pad, HVAC soft behind, soft smile, full body visible from head to toe, feet clearly visible on the deck, shoulders soft, long neck, right hand resting lightly, left arm relaxed",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "C02",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing far in the corner so mechanical units and night sky read, subject medium in frame, full body visible from head to toe, chin slightly down, eyes through the lashes, weight on the right leg, left knee soft",
+          "framing": "full_body_negative_space",
+          "framing_tech": "long distance shot, full body visible from head to toe, feet clearly visible touching the ground, subject small in frame, large empty space around the figure, wide environment background, entire body inside the frame",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "C03",
+          "type": "sitting",
+          "stage": "glamour",
+          "prompt": "sitting on a low roof unit edge carefully, ankles crossed, hands on the metal, soft smile, chin slightly down toward camera, right forearm on the raised knee",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "sitting",
+          "_refined": true
+        },
+        {
+          "id": "C04",
+          "type": "leaning",
+          "stage": "glamour",
+          "prompt": "leaning both hands on a vent housing, body stretched, looking toward camera, shoulders soft, long neck, left hand in the hair, right hand at the thigh",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "leaning",
+          "_refined": true
+        },
+        {
+          "id": "C05",
+          "type": "kneeling",
+          "stage": "intimate",
+          "prompt": "kneeling on the deck in the corner, hands on thighs, night air, quiet gaze toward camera, right knee slightly advanced",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3"
+          ],
+          "min_level": 2,
+          "max_level": 3,
+          "_pose_class": "kneeling",
+          "_refined": true
+        },
+        {
+          "id": "C06",
+          "type": "close_beauty",
+          "stage": "beauty",
+          "prompt": "close beauty in the quieter corner light, soft city spill, shoulders soft, long neck, weight on the left leg, right hip out",
+          "framing": "close_up",
+          "framing_tech": "close-up framing, face and shoulders, shallow depth of field",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "close_beauty",
+          "_refined": true
+        },
+        {
+          "id": "C07",
+          "type": "lying",
+          "stage": "intimate",
+          "prompt": "lying on her side on the deck in the corner, soft intimate gaze, hips relaxed, shoulders open to the light, right knee drawn forward, left leg extended",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "lying",
+          "_refined": true
+        },
+        {
+          "id": "C08",
+          "type": "all_fours",
+          "stage": "intimate",
+          "prompt": "on all fours in the corner looking back, arched back, right knee slightly advanced",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "over_shoulder",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "all_fours",
+          "_refined": true
+        },
+        {
+          "id": "C09",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing in profile at the corner units, hand trailing the metal, full body visible from head to toe, feet clearly visible, chin slightly down, eyes through the lashes, right hand resting lightly, left arm relaxed",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "profile",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "C10",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing looking back over the shoulder from the corner, full body visible from head to toe, weight on the far leg, near hip cocked, weight on the right leg, left knee soft",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "over_shoulder",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "C11",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing three-quarter at a unit, far hand on metal, near hand on hip, full body visible from head to toe",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing"
+        },
+        {
+          "id": "C12",
+          "type": "sitting",
+          "stage": "glamour",
+          "prompt": "sitting on the deck with back against a unit, knees up, quiet mood, spine long, weight on one hip, right forearm on the raised knee",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "sitting",
+          "_refined": true
+        },
+        {
+          "id": "C13",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing hands on hips in the corner, confident, full body visible from head to toe, feet clearly visible, chin slightly down, eyes through the lashes, weight on the left leg, right hip out",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "C14",
+          "type": "lying",
+          "stage": "intimate",
+          "prompt": "lying on her back on the deck in the corner, knees bent, looking up at night sky, long soft body line, right knee drawn forward, left leg extended",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "high_angle",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "lying",
+          "_refined": true
+        },
+        {
+          "id": "C15",
+          "type": "kneeling",
+          "stage": "intimate",
+          "prompt": "kneeling upright in the corner, hands in her hair, quiet gaze toward camera, left hand on the thigh, right hand soft on the surface",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3"
+          ],
+          "min_level": 2,
+          "max_level": 3,
+          "_pose_class": "kneeling",
+          "_refined": true
+        },
+        {
+          "id": "C16",
+          "type": "standing",
+          "stage": "glamour",
+          "prompt": "standing still from the corner toward the pad, weight settled, full body visible from head to toe, feet clearly visible, soft S-curve through the waist, right hand resting lightly, left arm relaxed",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_0",
+            "level_1",
+            "level_2"
+          ],
+          "min_level": 0,
+          "max_level": 2,
+          "_pose_class": "standing",
+          "_refined": true
+        },
+        {
+          "id": "Z_Corner-X1",
+          "type": "present",
+          "stage": "intimate",
+          "prompt": "kneeling present at the quiet corner, hips elevated toward the lens, knees wide, looking back, hips high, knees wide, her exposed rear and open pussy fully presented, chin over the shoulder, eyes on the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Corner-X2",
+          "type": "present",
+          "stage": "intimate",
+          "prompt": "presenting from a low crouch at the quiet corner, hips pushed back toward the lens, knees wide, looking back over the shoulder, the present held in the lower half of the frame",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Corner-X3",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "kneeling at the quiet corner with her back to the lens, hips high, her anus fully visible and open in frame, looking back, spine long",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Corner-X4",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "kneeling at the quiet corner with the hips squared to the lens, her anus fully visible and open in frame, head turned back along the shoulder, lower back arched",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Corner-X5",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "on all fours at the quiet corner, looking back, one hand spreading her ass cheek open in explicitly spreading herself open, arched back, weight forward on the free hand",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Corner-X6",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "on all fours at the quiet corner, hips high and one hand spreading her ass cheek open in explicitly spreading herself open, shoulders low, face turned to the lens",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Corner-X7",
+          "type": "low_pov",
+          "stage": "intimate",
+          "prompt": "low point-of-view between knees spread wide at the quiet corner, body above the lens, her exposed open vulva dominant in the frame, eyes down the body toward the camera",
+          "framing": "low_pov",
+          "framing_tech": "camera very low between the thighs, genitals center frame",
+          "camera_angle": "low",
+          "angle_tech": "low angle looking up, legs and hips dominant",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "low_pov",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Corner-X8",
+          "type": "low_pov",
+          "stage": "intimate",
+          "prompt": "low point-of-view from the floor at the quiet corner, knees spread wide and open pussy above the lens, hands holding the thighs apart, eyes down the body",
+          "framing": "medium",
+          "framing_tech": "medium shot from the hips up, open lap and hands centered, face in the upper third",
+          "camera_angle": "low",
+          "angle_tech": "low angle looking up, legs and hips dominant",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "low_pov",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Corner-X9",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "butterfly seat at the quiet corner, soles together, knees open wide, hands braced behind, chest open, gaze straight into the lens",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Corner-X10",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "butterfly seat at the quiet corner, soles together and knees wide, her exposed open pussy centered in the frame, hands braced behind, face soft above",
+          "framing": "medium",
+          "framing_tech": "medium shot from the hips up, open lap and hands centered, face in the upper third",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Corner-X11",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "butterfly seat at the quiet corner, soles together and knees dropped wide open, the open exposed vulva held in the whole figure, hands braced behind, chest open, gaze straight into the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_high",
+          "angle_tech": "slightly high camera, gentle downward look over the figure",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Corner-X12",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "on her back at the quiet corner, knees in M shape, hips slightly lifted, arms above the head, looking up into the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "high",
+          "angle_tech": "high angle looking down",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Corner-X13",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "on her back at the quiet corner, knees in M shape and open toward the lens, hips lifted, one arm above the head, face tipped back",
+          "framing": "medium_full",
+          "framing_tech": "cowboy shot from mid-thigh up, full legs from mid-thigh visible, clear space above the head, subject does not fill the frame, balanced empty space beside the shoulders",
+          "camera_angle": "high",
+          "angle_tech": "high angle looking down",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Corner-X14",
+          "type": "fingering",
+          "stage": "intimate",
+          "prompt": "seated at the quiet corner, one hand between thighs spread open with fingers clearly spreading and inside her pussy, soft arch through the lower back, chin down, eyes through the lashes",
+          "framing": "medium",
+          "framing_tech": "medium shot waist up, empty space around the shoulders",
+          "camera_angle": "eye_level",
+          "angle_tech": "camera at eye level, natural perspective",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "fingering",
+          "_heat_pass": true
+        },
+        {
+          "id": "Z_Corner-X15",
+          "type": "fingering",
+          "stage": "intimate",
+          "prompt": "seated at the quiet corner with her knees parted toward the lens, one hand between the thighs with fingers clearly spreading and inside her pussy, the whole figure in frame, arch through the lower back, eyes through the lashes",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible from head to toe, feet clearly visible touching the ground, legs fully visible, entire body inside the frame, subject occupying medium portion of the frame, wide environment visible",
+          "camera_angle": "slightly_low",
+          "angle_tech": "slightly low camera, subtle hero elevation without distortion",
+          "compatible_clothing_levels": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 2,
+          "max_level": 4,
+          "_pose_class": "fingering",
+          "_heat_pass": true
+        },
+        {
+          "id": "scene_4_0",
+          "type": "sitting",
+          "stage": "intimate",
+          "prompt": "sitting on the dry roof in the quiet corner beside the mechanical units, looking toward the helipad",
+          "framing": "medium_full",
+          "framing_tech": "three-quarter shot from mid-thigh up, subject and setting visible",
+          "camera_angle": "three_quarter",
+          "compatible_clothing_levels": [
+            "level_4"
+          ],
+          "min_level": 4,
+          "max_level": 4,
+          "_pose_class": "sitting"
+        },
+        {
+          "id": "scene_4_1",
+          "type": "kneeling",
+          "stage": "intimate",
+          "prompt": "kneeling on the dry roof beside the mechanical units, looking toward the city lights",
+          "framing": "full_body",
+          "framing_tech": "full body shot, subject and setting visible",
+          "camera_angle": "eye_level",
+          "compatible_clothing_levels": [
+            "level_4"
+          ],
+          "min_level": 4,
+          "max_level": 4,
+          "_pose_class": "kneeling"
+        },
+        {
+          "id": "Z_Corner-HX1",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "lying on her back, one leg stretched straight up, the other knee open, hands on the raised ankle, her exposed vulva fully open and facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Corner-HX2",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "lying on her back, knees wide, both hands spreading her outer lips wide open so her pussy is fully exposed to the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Corner-HX3",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "on all fours, both hands gripping her cheeks and pulling them wide so her anus is fully open and centred, looking back over her shoulder",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "over_shoulder_rear",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Corner-HX4",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "lying on her back in a deep W pose, feet flat and wide, knees open hard, her exposed vulva facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Corner-HX5",
+          "type": "butterfly",
+          "stage": "intimate",
+          "prompt": "lying on her back in deep butterfly, soles together, knees forced wide, both hands spreading her outer lips, open vulva facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "butterfly",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Corner-HX6",
+          "type": "present",
+          "stage": "intimate",
+          "prompt": "on all fours, deep arch, hips high, knees wide, looking back, her exposed rear and open pussy clearly visible to the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "over_shoulder_rear",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "present",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Corner-HX7",
+          "type": "hand_spread",
+          "stage": "intimate",
+          "prompt": "squatting with knees wide, both hands spreading her pussy open above the low camera, looking down into the lens",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_low",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "hand_spread",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Corner-HX8",
+          "type": "anus_present",
+          "stage": "intimate",
+          "prompt": "on all fours, hips vertical, both hands spreading her cheeks so her anus faces the low camera directly, looking back",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_low",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "anus_present",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Corner-HX9",
+          "type": "fingering",
+          "stage": "intimate",
+          "prompt": "lying on her back, knees open, both hands at her centre — one spreading her lips wide, two fingers of the other clearly inside — wet open vulva facing the camera",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "fingering",
+          "_hard_explicit": true
+        },
+        {
+          "id": "Z_Corner-HX10",
+          "type": "m_pose",
+          "stage": "intimate",
+          "prompt": "lying on her back, both legs raised in a wide V, ankles held, hips slightly lifted, her exposed vulva centred and open",
+          "framing": "full_body",
+          "framing_tech": "full body shot, entire body visible, explicit anatomy clear in frame",
+          "camera_angle": "slightly_high",
+          "compatible_clothing_levels": [
+            "level_3",
+            "level_4"
+          ],
+          "min_level": 3,
+          "max_level": 4,
+          "_pose_class": "m_pose",
+          "_hard_explicit": true
+        }
+      ]
+    }
+  ],
+  "_quality": "gold_v2",
+  "_hand_written": "2.0.9",
+  "_source_reference": "Freehand gold — pad, edge, lights, door, corner unique night beats",
+  "_pose_refined": true,
+  "_refine_note": "Existing pieces upgraded using bank grammar (glamour + L/R); bank not bulk-copied.",
+  "_explicit_intimate": true,
+  "_piece_count": 176,
+  "_heat_pass": {
+    "pass": "heat",
+    "families": [
+      "present",
+      "anus_present",
+      "hand_spread",
+      "low_pov",
+      "butterfly",
+      "m_pose",
+      "fingering"
+    ],
+    "levels": [
+      2,
+      3,
+      4
+    ],
+    "depth": 2,
+    "note": "Explicit pose register written into every zone that lacked it. The room the set undresses in carries two readings per family per crop, because the bare tail is shot there; every other zone carries one. The place phrase is taken from the zone's own pose lines, the framing and angle technology from the generated locations, so one camera dialect covers the library. Nothing existing was changed."
+  },
+  "story_beats": {
+    "level": "level_0",
+    "zone_id": "Z_Pad",
+    "kind": "activity",
+    "max_shots": 4,
+    "piece_ids": [
+      "STORY1",
+      "STORY2",
+      "STORY3",
+      "STORY4"
+    ]
+  },
+  "story_stages": [
+    {
+      "id": "access",
+      "level": "level_1",
+      "zone_id": "Z_Door",
+      "max_shots": 2,
+      "piece_ids": [
+        "scene_1_0",
+        "scene_1_1"
+      ]
+    },
+    {
+      "id": "markings",
+      "level": "level_2",
+      "zone_id": "Z_Pad",
+      "max_shots": 2,
+      "piece_ids": [
+        "scene_2_0",
+        "scene_2_1"
+      ]
+    },
+    {
+      "id": "floodlight",
+      "level": "level_3",
+      "zone_id": "Z_Lights",
+      "max_shots": 2,
+      "piece_ids": [
+        "scene_3_0",
+        "scene_3_1"
+      ]
+    },
+    {
+      "id": "roof_corner",
+      "level": "level_4",
+      "zone_id": "Z_Corner",
+      "max_shots": 2,
+      "piece_ids": [
+        "scene_4_0",
+        "scene_4_1"
+      ]
+    }
+  ]
+}
