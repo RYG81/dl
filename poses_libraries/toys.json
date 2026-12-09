@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "product": "EROTICA",
+  "description": {
+    "en": "Sex toy catalogue. Selectable for any photo set. When chosen, the toy is named in the shot prompt and toy_use poses are preferred at level 3–4.",
+    "fr": "Catalogue de sex-toys. Sélectionnable pour tout photo set."
+  },
+  "toys": [
+    {
+      "id": "smooth_dildo_pink",
+      "name": "Smooth pink silicone dildo",
+      "category": "dildo",
+      "material": "silicone",
+      "color": "soft pink",
+      "size": "medium",
+      "prompt": "a smooth soft-pink silicone dildo with a realistic head and subtle veins, medium length",
+      "tags": [
+        "dildo",
+        "silicone",
+        "pink",
+        "realistic"
+      ],
+      "use_levels": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "realistic_dildo_flesh",
+      "name": "Realistic flesh-tone dildo",
+      "category": "dildo",
+      "material": "silicone",
+      "color": "flesh tone",
+      "size": "medium-large",
+      "prompt": "a realistic flesh-tone silicone dildo with defined head and shaft detail, medium-large",
+      "tags": [
+        "dildo",
+        "realistic",
+        "flesh"
+      ],
+      "use_levels": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "glass_dildo_clear",
+      "name": "Clear glass dildo",
+      "category": "dildo",
+      "material": "glass",
+      "color": "clear",
+      "size": "medium",
+      "prompt": "a clear tempered glass dildo with a smooth curved shaft and rounded head, catching the light",
+      "tags": [
+        "dildo",
+        "glass",
+        "clear"
+      ],
+      "use_levels": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "slim_dildo_black",
+      "name": "Slim black dildo",
+      "category": "dildo",
+      "material": "silicone",
+      "color": "black",
+      "size": "slim",
+      "prompt": "a slim black silicone dildo with a tapered head, elegant and minimal",
+      "tags": [
+        "dildo",
+        "black",
+        "slim"
+      ],
+      "use_levels": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "wand_vibrator_white",
+      "name": "White wand vibrator",
+      "category": "vibrator",
+      "material": "silicone and plastic",
+      "color": "white",
+      "size": "full-size wand",
+      "prompt": "a full-size white wand vibrator with a large rounded head and long handle",
+      "tags": [
+        "vibrator",
+        "wand",
+        "white"
+      ],
+      "use_levels": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "wand_vibrator_black",
+      "name": "Black wand vibrator",
+      "category": "vibrator",
+      "material": "silicone and plastic",
+      "color": "black",
+      "size": "full-size wand",
+      "prompt": "a full-size black wand vibrator with a large rounded head",
+      "tags": [
+        "vibrator",
+        "wand",
+        "black"
+      ],
+      "use_levels": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "bullet_vibrator_rose",
+      "name": "Rose gold bullet vibrator",
+      "category": "vibrator",
+      "material": "metal and silicone",
+      "color": "rose gold",
+      "size": "small bullet",
+      "prompt": "a small rose-gold bullet vibrator with a smooth tapered tip, held between her fingers",
+      "tags": [
+        "vibrator",
+        "bullet",
+        "rose gold"
+      ],
+      "use_levels": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "rabbit_vibrator_purple",
+      "name": "Purple rabbit vibrator",
+      "category": "vibrator",
+      "material": "silicone",
+      "color": "purple",
+      "size": "medium",
+      "prompt": "a purple silicone rabbit vibrator with a curved shaft and a smaller external arm",
+      "tags": [
+        "vibrator",
+        "rabbit",
+        "purple"
+      ],
+      "use_levels": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "butt_plug_small_black",
+      "name": "Small black butt plug",
+      "category": "plug",
+      "material": "silicone",
+      "color": "black",
+      "size": "small",
+      "prompt": "a small black silicone butt plug with a flared base, clearly seated",
+      "tags": [
+        "plug",
+        "butt plug",
+        "black",
+        "small"
+      ],
+      "use_levels": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "butt_plug_jewel_pink",
+      "name": "Pink jewel butt plug",
+      "category": "plug",
+      "material": "metal and crystal",
+      "color": "silver with pink jewel",
+      "size": "small-medium",
+      "prompt": "a metal butt plug with a bright pink jewel base, the jewel visible between her cheeks",
+      "tags": [
+        "plug",
+        "jewel",
+        "pink",
+        "metal"
+      ],
+      "use_levels": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "butt_plug_jewel_blue",
+      "name": "Blue jewel butt plug",
+      "category": "plug",
+      "material": "metal and crystal",
+      "color": "silver with blue jewel",
+      "size": "small-medium",
+      "prompt": "a metal butt plug with a deep blue jewel base, clearly visible",
+      "tags": [
+        "plug",
+        "jewel",
+        "blue",
+        "metal"
+      ],
+      "use_levels": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "anal_beads_black",
+      "name": "Black anal beads",
+      "category": "beads",
+      "material": "silicone",
+      "color": "black",
+      "size": "string of graduated beads",
+      "prompt": "a string of black silicone anal beads, graduated in size, with a ring pull",
+      "tags": [
+        "beads",
+        "anal",
+        "black"
+      ],
+      "use_levels": [
+        4
+      ]
+    },
+    {
+      "id": "suction_cup_dildo",
+      "name": "Suction-cup dildo",
+      "category": "dildo",
+      "material": "silicone",
+      "color": "flesh tone",
+      "size": "medium",
+      "prompt": "a flesh-tone silicone dildo with a strong suction-cup base, fixed to the surface",
+      "tags": [
+        "dildo",
+        "suction",
+        "rideable"
+      ],
+      "use_levels": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "curved_gspot_dildo",
+      "name": "Curved G-spot dildo",
+      "category": "dildo",
+      "material": "silicone",
+      "color": "lavender",
+      "size": "medium",
+      "prompt": "a lavender silicone dildo with a pronounced upward curve designed for G-spot pressure",
+      "tags": [
+        "dildo",
+        "curved",
+        "g-spot"
+      ],
+      "use_levels": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "remote_egg_vibrator",
+      "name": "Remote egg vibrator",
+      "category": "vibrator",
+      "material": "silicone",
+      "color": "soft pink",
+      "size": "small egg",
+      "prompt": "a small soft-pink silicone vibrating egg with a thin retrieval cord",
+      "tags": [
+        "vibrator",
+        "egg",
+        "insertable"
+      ],
+      "use_levels": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "crystal_wand",
+      "name": "Clear crystal wand",
+      "category": "dildo",
+      "material": "glass",
+      "color": "clear with faint swirl",
+      "size": "medium",
+      "prompt": "a clear glass crystal wand with a gentle curve and smooth rounded ends, refracting light",
+      "tags": [
+        "dildo",
+        "glass",
+        "wand",
+        "crystal"
+      ],
+      "use_levels": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "double_ended_dildo",
+      "name": "Double-ended dildo",
+      "category": "dildo",
+      "material": "silicone",
+      "color": "deep purple",
+      "size": "long",
+      "prompt": "a long deep-purple double-ended silicone dildo, flexible shaft with a head at each end",
+      "tags": [
+        "dildo",
+        "double",
+        "purple"
+      ],
+      "use_levels": [
+        4
+      ]
+    },
+    {
+      "id": "clit_sucker_rose",
+      "name": "Rose clit sucker",
+      "category": "vibrator",
+      "material": "silicone",
+      "color": "rose red",
+      "size": "compact",
+      "prompt": "a rose-red silicone clitoral suction toy shaped like a small rose bloom",
+      "tags": [
+        "vibrator",
+        "suction",
+        "clit",
+        "rose"
+      ],
+      "use_levels": [
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}
